@@ -6,7 +6,7 @@ import {
 } from './i18n/formatters';
 import type { LanguageCode } from './i18n/types';
 
-const API_BASE_URL = process.env.NEXT_PUBLIC_API_URL || 'http://localhost:5001/api';
+const API_BASE_URL = process.env.NEXT_PUBLIC_API_URL || 'https://smartds-backend.onrender.com';
 
 function getActiveLanguage(): LanguageCode {
   if (typeof window === 'undefined') return DEFAULT_LANGUAGE;
