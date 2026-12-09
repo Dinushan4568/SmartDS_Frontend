@@ -1,0 +1,208 @@
+const en = {
+  // Header branding
+  documentTitle: 'SmartDS ERP | Divisional Secretariat Sooriyawewa',
+  orgTitle: 'Divisional Secretariat Sooriyawewa',
+  orgSubtitle: 'ප්‍රාදේශීය ලේකම් කාර්යාලය - සූරියවැව',
+  orgLogoAlt: 'Divisional Secretariat Sooriyawewa Logo',
+  toggleNavigation: 'Toggle navigation menu',
+
+  // Header right actions
+  profileMenuAria: 'User profile menu ({name})',
+  profileMenuTitle: 'Account & Profile',
+  profileMenuLabel: 'User profile',
+  signOut: 'Sign Out',
+  defaultOfficer: 'Officer',
+  authenticatedOfficer: 'Authenticated Officer',
+
+  // Notifications
+  notificationsTitle: 'Notifications',
+  notificationsAria: 'Notifications',
+  notificationsUnreadAria: 'Notifications ({count} unread)',
+  newCount: '{count} new',
+  markAllRead: 'Mark all read',
+  noNotifications: 'No notifications yet',
+
+  // Language Selector
+  languageSelectorTitle: 'Change Language',
+  languageSelectorAria: 'Select application language',
+  languageMenuLabel: 'Language selection',
+  languageMenuHeader: 'Display Language',
+
+  // Sidebar groups
+  'group.coreAdmin': 'Core Administration',
+  'group.leaveManagement': 'Leave Management (FPS)',
+  'group.storeInventory': 'Store & Inventory (STR)',
+  'group.specialDuties': 'Special Operational Duties',
+
+  // Sidebar navigation items
+  'item.dashboard': 'Dashboard',
+  'item.dashboardSub': 'Overview & System Metrics',
+  'item.duties': 'Special Duty Assignment',
+  'item.dutiesSub': 'Operational Role Allocation',
+  'item.maintainer': 'System Maintainer Desk',
+  'item.maintainerSub': 'Account & Reset Authorizations',
+  'item.users': 'Users & Officers',
+  'item.usersSub': 'Staff Accounts & Profiles',
+  'item.branches': 'Administrative Branches',
+  'item.branchesSub': 'Divisional Units & Sections',
+  'item.roles': 'Role & Permission Matrix',
+  'item.rolesSub': 'Access Control Policies',
+  'item.audit': 'Security Audit Logs',
+  'item.auditSub': 'Immutable Event Trail',
+  'item.myLeaves': 'My Leaves & Apply',
+  'item.myLeavesSub': 'Balance & Applications',
+  'item.leaveApprovals': 'Leave Approvals',
+  'item.leaveApprovalsSub': 'Review & Authorization',
+  'item.leaveRegister': 'Annual Leave Register',
+  'item.leaveRegisterSub': 'Official Yearly Summary',
+  'item.requisitions': 'Requisitions & Approvals',
+  'item.requisitionsSub': 'Item Requests & Issue',
+  'item.stockManagement': 'Stock Management',
+  'item.stockManagementSub': 'Catalog & Stock Ledger',
+  'item.inventoryReports': 'Summary & Reports',
+  'item.inventoryReportsSub': 'Valuation & Stock Audits',
+  'item.postalRegistry': 'Postal Registry (FRM)',
+  'item.postalRegistrySub': 'Inward & Outward Letters',
+
+  // Sidebar duty badge & footer
+  specialDutyBadge: 'Special Duty',
+  lanModeActive: 'LAN Mode Active',
+  lanModeDesc:
+    'Running 100% on-premise on this host without cloud dependencies.',
+} as const;
+
+type NavKey = keyof typeof en;
+
+const si: Record<NavKey, string> = {
+  documentTitle: 'SmartDS ERP | සූරියවැව ප්‍රාදේශීය ලේකම් කාර්යාලය',
+  orgTitle: 'ප්‍රාදේශීය ලේකම් කාර්යාලය - සූරියවැව',
+  orgSubtitle: 'Divisional Secretariat Sooriyawewa',
+  orgLogoAlt: 'සූරියවැව ප්‍රාදේශීය ලේකම් කාර්යාලයේ ලාංඡනය',
+  toggleNavigation: 'සංචාලන මෙනුව විවෘත කරන්න',
+
+  profileMenuAria: 'පරිශීලක පැතිකඩ මෙනුව ({name})',
+  profileMenuTitle: 'ගිණුම සහ පැතිකඩ',
+  profileMenuLabel: 'පරිශීලක පැතිකඩ',
+  signOut: 'පිටවන්න',
+  defaultOfficer: 'නිලධාරී',
+  authenticatedOfficer: 'සත්‍යාපිත නිලධාරී',
+
+  notificationsTitle: 'දැනුම්දීම්',
+  notificationsAria: 'දැනුම්දීම්',
+  notificationsUnreadAria: 'දැනුම්දීම් (නොකියවූ {count})',
+  newCount: 'නව {count}',
+  markAllRead: 'සියල්ල කියවූ ලෙස සලකුණු කරන්න',
+  noNotifications: 'තවම දැනුම්දීම් නොමැත',
+
+  languageSelectorTitle: 'භාෂාව වෙනස් කරන්න',
+  languageSelectorAria: 'යෙදුම් භාෂාව තෝරන්න',
+  languageMenuLabel: 'භාෂා තේරීම',
+  languageMenuHeader: 'ප්‍රදර්ශන භාෂාව',
+
+  'group.coreAdmin': 'මූලික පරිපාලනය',
+  'group.leaveManagement': 'නිවාඩු කළමනාකරණය (FPS)',
+  'group.storeInventory': 'ගබඩා හා තොග (STR)',
+  'group.specialDuties': 'විශේෂ මෙහෙයුම් රාජකාරි',
+
+  'item.dashboard': 'ප්‍රධාන පුවරුව',
+  'item.dashboardSub': 'සාරාංශය සහ පද්ධති දත්ත',
+  'item.duties': 'විශේෂ රාජකාරි පැවරුම',
+  'item.dutiesSub': 'මෙහෙයුම් රාජකාරි වෙන් කිරීම',
+  'item.maintainer': 'පද්ධති නඩත්තු පුවරුව',
+  'item.maintainerSub': 'ගිණුම් සහ මුරපද අනුමැතිය',
+  'item.users': 'පරිශීලකයින් හා නිලධාරීන්',
+  'item.usersSub': 'කාර්ය මණ්ඩල ගිණුම්',
+  'item.branches': 'පාලන අංශ',
+  'item.branchesSub': 'කොට්ඨාස අංශ සහ ඒකක',
+  'item.roles': 'භූමිකා සහ අවසර',
+  'item.rolesSub': 'ප්‍රවේශ පාලන ප්‍රතිපත්ති',
+  'item.audit': 'ආරක්ෂක විගණන ලේඛන',
+  'item.auditSub': 'සිදුවීම් විගණන වාර්තා',
+  'item.myLeaves': 'මගේ නිවාඩු සහ අයදුම්',
+  'item.myLeavesSub': 'නිවාඩු ඉල්ලීම සහ ඉතිරිය',
+  'item.leaveApprovals': 'නිවාඩු අනුමැතිය',
+  'item.leaveApprovalsSub': 'සමාලෝචනය සහ අනුමතිය',
+  'item.leaveRegister': 'වාර්ෂික නිවාඩු ලේඛනය',
+  'item.leaveRegisterSub': 'නිල වාර්ෂික සාරාංශය',
+  'item.requisitions': 'භාණ්ඩ ඉල්ලීම් සහ අනුමැතිය',
+  'item.requisitionsSub': 'ඉල්ලීම් සහ නිකුත් කිරීම',
+  'item.stockManagement': 'තොග කළමනාකරණය',
+  'item.stockManagementSub': 'භාණ්ඩ නාමාවලිය සහ තොග',
+  'item.inventoryReports': 'තොග වාර්තා සහ සාරාංශය',
+  'item.inventoryReportsSub': 'තක්සේරු සහ විගණන වාර්තා',
+  'item.postalRegistry': 'තැපැල් හා ලිපි ලේඛන (FRM)',
+  'item.postalRegistrySub': 'ලැබෙන සහ යවන ලිපි',
+
+  specialDutyBadge: 'විශේෂ රාජකාරිය',
+  lanModeActive: 'LAN මාදිලිය සක්‍රීයයි',
+  lanModeDesc:
+    'වලාකුළු සේවා නොමැතිව මෙම සේවාදායකයේ 100% දේශීයව ක්‍රියාත්මක වේ.',
+};
+
+const ta: Record<NavKey, string> = {
+  documentTitle: 'SmartDS ERP | பிரதேச செயலகம் - சூரியவெவ',
+  orgTitle: 'பிரதேச செயலகம் - சூரியவெவ',
+  orgSubtitle: 'Divisional Secretariat Sooriyawewa',
+  orgLogoAlt: 'சூரியவெவ பிரதேச செயலக இலச்சினை',
+  toggleNavigation: 'வழிசெலுத்தல் பட்டியைத் திறக்கவும்',
+
+  profileMenuAria: 'பயனர் சுயவிவரப் பட்டி ({name})',
+  profileMenuTitle: 'கணக்கு & சுயவிவரம்',
+  profileMenuLabel: 'பயனர் சுயவிவரம்',
+  signOut: 'வெளியேறு',
+  defaultOfficer: 'அதிகாரி',
+  authenticatedOfficer: 'அங்கீகரிக்கப்பட்ட அதிகாரி',
+
+  notificationsTitle: 'அறிவிப்புகள்',
+  notificationsAria: 'அறிவிப்புகள்',
+  notificationsUnreadAria: 'அறிவிப்புகள் ({count} படிக்காதவை)',
+  newCount: '{count} புதியவை',
+  markAllRead: 'அனைத்தையும் படித்ததாகக் குறி',
+  noNotifications: 'இன்னும் அறிவிப்புகள் எதுவுமில்லை',
+
+  languageSelectorTitle: 'மொழியை மாற்று',
+  languageSelectorAria: 'பயன்பாட்டு மொழியைத் தேர்ந்தெடு',
+  languageMenuLabel: 'மொழித் தேர்வு',
+  languageMenuHeader: 'காட்சி மொழி',
+
+  'group.coreAdmin': 'முதன்மை நிர்வாகம்',
+  'group.leaveManagement': 'விடுமுறை முகாமைத்துவம் (FPS)',
+  'group.storeInventory': 'களஞ்சியம் & இருப்பு (STR)',
+  'group.specialDuties': 'விசேட செயல்பாட்டுக் கடமைகள்',
+
+  'item.dashboard': 'முதன்மைப் பலகை',
+  'item.dashboardSub': 'கண்ணோட்டம் & புள்ளிவிவரம்',
+  'item.duties': 'விசேட கடமை ஒதுக்கீடு',
+  'item.dutiesSub': 'செயல்பாட்டுப் பொறுப்பு பகிர்வு',
+  'item.maintainer': 'கணினி பராமரிப்பு மேசை',
+  'item.maintainerSub': 'கணக்கு & கடவுச்சொல் அனுமதி',
+  'item.users': 'பயனர்கள் & அதிகாரிகள்',
+  'item.usersSub': 'ஊழியர் கணக்குகள் & சுயவிவரம்',
+  'item.branches': 'நிர்வாகப் பிரிவுகள்',
+  'item.branchesSub': 'பிரதேச அலகுகள் & பிரிவுகள்',
+  'item.roles': 'பாத்திரம் & அனுமதி அணி',
+  'item.rolesSub': 'அணுகல் கட்டுப்பாட்டுக் கொள்கை',
+  'item.audit': 'பாதுகாப்பு தணிக்கை பதிவுகள்',
+  'item.auditSub': 'நிகழ்வு தணிக்கை வரலாறு',
+  'item.myLeaves': 'எனது விடுமுறை & விண்ணப்பம்',
+  'item.myLeavesSub': 'விடுமுறை இருப்பு & கோரிக்கை',
+  'item.leaveApprovals': 'விடுமுறை ஒப்புதல்கள்',
+  'item.leaveApprovalsSub': 'மறுஆய்வு & அங்கீகாரம்',
+  'item.leaveRegister': 'வருடாந்த விடுமுறைப் பதிவேடு',
+  'item.leaveRegisterSub': 'அதிகாரப்பூர்வ ஆண்டுச் சுருக்கம்',
+  'item.requisitions': 'கோரிக்கைகள் & ஒப்புதல்கள்',
+  'item.requisitionsSub': 'பொருள் கோரிக்கை & விநியோகம்',
+  'item.stockManagement': 'இருப்பு முகாமைத்துவம்',
+  'item.stockManagementSub': 'பொருள் பட்டியல் & பதிவேடு',
+  'item.inventoryReports': 'சுருக்கம் & அறிக்கைகள்',
+  'item.inventoryReportsSub': 'மதிப்பீடு & இருப்புத் தணிக்கை',
+  'item.postalRegistry': 'தபால் பதிவேடு (FRM)',
+  'item.postalRegistrySub': 'உள்வரும் & வெளிச்செல்லும் கடிதங்கள்',
+
+  specialDutyBadge: 'விசேட கடமை',
+  lanModeActive: 'LAN முறை செயலில்',
+  lanModeDesc:
+    'மேகக்கணிச் சார்புகள் இன்றி 100% உள்ளக வளாகத்தில் இயங்குகிறது.',
+};
+
+export const navTranslations = { en, si, ta };

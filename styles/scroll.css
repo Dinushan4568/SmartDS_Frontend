@@ -1,0 +1,138 @@
+/* ─── Universal Scrollbar & Scroll Management System ───────────────── */
+
+/* 1. Global / Default Scrollbar */
+@supports (scrollbar-width: thin) {
+  .scrollbar-thin {
+    scrollbar-width: thin;
+    scrollbar-color: #cbd5e1 transparent;
+  }
+  .dark .scrollbar-thin {
+    scrollbar-color: #334155 transparent;
+  }
+
+  .scrollbar-none {
+    scrollbar-width: none;
+  }
+
+  .scrollbar-visible {
+    scrollbar-width: thin;
+    scrollbar-color: #94a3b8 rgba(241, 245, 249, 0.7);
+  }
+  .dark .scrollbar-visible {
+    scrollbar-color: #475569 rgba(30, 41, 59, 0.7);
+  }
+}
+
+/* 2. WebKit (Chrome, Edge, Safari, Opera) */
+.scrollbar-thin::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+.scrollbar-thin::-webkit-scrollbar-track {
+  background: transparent;
+}
+.scrollbar-thin::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 9999px;
+  transition: background 0.15s ease-in-out;
+}
+.dark .scrollbar-thin::-webkit-scrollbar-thumb {
+  background: #334155;
+}
+.scrollbar-thin::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+.dark .scrollbar-thin::-webkit-scrollbar-thumb:hover {
+  background: #64748b;
+}
+
+/* Hide scrollbar completely while maintaining scrollability */
+.scrollbar-none::-webkit-scrollbar {
+  display: none;
+  width: 0;
+  height: 0;
+}
+.scrollbar-none {
+  -ms-overflow-style: none; /* IE and Edge */
+}
+
+/* 3. High-Visibility Scrollbar (Tables, Data Grids, 2-Axis Matrices) */
+.scrollbar-visible::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+.scrollbar-visible::-webkit-scrollbar-track {
+  background: rgba(241, 245, 249, 0.85);
+  border-radius: 8px;
+}
+.dark .scrollbar-visible::-webkit-scrollbar-track {
+  background: rgba(15, 23, 42, 0.85);
+}
+.scrollbar-visible::-webkit-scrollbar-thumb {
+  background: #94a3b8;
+  border-radius: 8px;
+  border: 2px solid transparent;
+  background-clip: padding-box;
+}
+.dark .scrollbar-visible::-webkit-scrollbar-thumb {
+  background: #475569;
+  border: 2px solid transparent;
+  background-clip: padding-box;
+}
+.scrollbar-visible::-webkit-scrollbar-thumb:hover {
+  background: #64748b;
+  border: 1px solid transparent;
+  background-clip: padding-box;
+}
+.dark .scrollbar-visible::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+  border: 1px solid transparent;
+  background-clip: padding-box;
+}
+
+/* 4. Overscroll Chaining & Containment Utilities */
+.overscroll-contain {
+  overscroll-behavior: contain;
+}
+.overscroll-auto {
+  overscroll-behavior: auto;
+}
+.overscroll-none {
+  overscroll-behavior: none;
+}
+.overscroll-x-contain {
+  overscroll-behavior-x: contain;
+}
+.overscroll-x-auto {
+  overscroll-behavior-x: auto;
+}
+.overscroll-y-contain {
+  overscroll-behavior-y: contain;
+}
+.overscroll-y-auto {
+  overscroll-behavior-y: auto;
+}
+
+/* 5. Gutter & Alignment */
+.scrollbar-gutter-stable {
+  scrollbar-gutter: stable;
+}
+
+/* 6. Smooth Scrolling with touch momentum */
+.touch-momentum {
+  -webkit-overflow-scrolling: touch;
+}
+
+/* 7. Dedicated Page & Sub-Section Scroll Chaining Classes */
+.main-page-scroll {
+  overflow-y: auto;
+  overflow-x: hidden;
+  overscroll-behavior-y: auto;
+}
+
+.sub-section-scroll {
+  overflow-y: auto;
+  overscroll-behavior-y: auto;
+  max-height: min(60vh, 600px);
+}
+

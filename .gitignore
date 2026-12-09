@@ -1,0 +1,12 @@
+node_modules/
+.next/
+out/
+build/
+dist/
+*.log
+.DS_Store
+
+# Environment files included as requested
+.env
+!.env.*
+.env.local
